@@ -1,0 +1,1 @@
+Esta wiki é designada aos desenvolvedores frontend. Aqui é onde deve-se criar páginas explicativas para códigos dos quais pedem explicação ou de algum código que caiba ser explicado. Antes de postar algo, veja se não já exista uma wiki sobre. Antes de questionar a equipe sobre, também veja se não exista algo sobre.
