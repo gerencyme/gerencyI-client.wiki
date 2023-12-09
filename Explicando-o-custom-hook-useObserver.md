@@ -17,4 +17,4 @@ O código acima referencia o CardComponent e avisa ao hook observer que ele é a
 
 Caso seja necessário mais informações sobre a classe IntersectionObserver, o link acima é bem útil, mas, em suma, ele observa algo referenciado no navegador do usuário.
 
-<a href="https://developer.mozilla.org/en-US/play">aqui</a> tem um exemplo da api sendo usada com Vanilla, onde você encontra até mesmo o exemplo do `entry.intersectionRatio`
+<a href="https://developer.mozilla.org/en-US/play">Aqui</a> tem um exemplo da api sendo usada com Vanilla, onde você encontra até mesmo o exemplo do `entry.intersectionRatio`
